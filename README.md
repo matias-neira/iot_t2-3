@@ -8,7 +8,6 @@ Grupo:
 **Demostración en video:** https://drive.google.com/file/d/1Wst2ql_CXg_fWsrSN2SU_fb23bBw7p8S/view?usp=sharing
 
 **Aclaraciones**
-- La tarea la realicé solo, ya que mi compañero no ha contestado mis mensajes en 3 semanas.
 - En la demostración se utilizo la rama PyQt6, debido a que la raspberry pi 5 tenía problemas instalando PyQt5, en esta rama (main) se encuentra la versión con PyQt5
 
 ## 1 Descripción de la Arquitectura del Sistema
